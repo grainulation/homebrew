@@ -4,29 +4,29 @@ class Irrigator < Formula
   license "MIT"
 
   # BEGIN GENERATED STABLE RELEASE
-  # Frozen runtime commit: 378e393d8f67e98468413a90c330986173ee1ed2
-  # Source SHA-256: d6fa60276a6a7ff7bd4b332367dc9a26abe664642a1d465b5d0dbe60c2000288
-  version "1.4.0"
+  # Frozen runtime commit: ac444a3584e27aa2401a99a10dd0de7e4644f9a2
+  # Source SHA-256: e90334627a448255dcfefb2f5085ddb50f70af0673261c997edcfbcc0b736a7f
+  version "1.4.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/grainulation/irrigator/releases/download/v1.4.0/irrigator-1.4.0-darwin-arm64.tar.gz"
-      sha256 "dba54160ebc5df22ae597390bff6af7dc8afdefddf8c605914dd8675ff9023a6"
+      url "https://github.com/grainulation/irrigator/releases/download/v1.4.1/irrigator-1.4.1-darwin-arm64.tar.gz"
+      sha256 "5068af3c406a72d90c5adb009be2c181182408e1e813989ea267141f43477e2f"
     end
     on_intel do
-      url "https://github.com/grainulation/irrigator/releases/download/v1.4.0/irrigator-1.4.0-darwin-amd64.tar.gz"
-      sha256 "ffc58563470ed3df5fe1a0c94487d034f4578016888c4ace40d52cfe61b6c264"
+      url "https://github.com/grainulation/irrigator/releases/download/v1.4.1/irrigator-1.4.1-darwin-amd64.tar.gz"
+      sha256 "fcbece05ceb3c535a7e7ebca660760dbe2b7a01626788995eeb038a9f13b30fb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/grainulation/irrigator/releases/download/v1.4.0/irrigator-1.4.0-linux-arm64.tar.gz"
-      sha256 "cc22418142e33af3b40d91caf5f09c87f6e220aa4b23d700276cbe845f2ecab9"
+      url "https://github.com/grainulation/irrigator/releases/download/v1.4.1/irrigator-1.4.1-linux-arm64.tar.gz"
+      sha256 "9974d6481857194b8e2beb67c5fc5fa40f106213e6d722539e301f3ac809bc3b"
     end
     on_intel do
-      url "https://github.com/grainulation/irrigator/releases/download/v1.4.0/irrigator-1.4.0-linux-amd64.tar.gz"
-      sha256 "8a3cb6228ffc53700a9ecfd8122fcce39879ba77c3a497629928b70d24f13e6d"
+      url "https://github.com/grainulation/irrigator/releases/download/v1.4.1/irrigator-1.4.1-linux-amd64.tar.gz"
+      sha256 "f09317cac5426ab20b4e11f41941ab8f0f9a9eae777a37e37af7627382a79d33"
     end
   end
   # END GENERATED STABLE RELEASE
