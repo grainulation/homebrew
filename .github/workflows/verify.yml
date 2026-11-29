@@ -16,7 +16,7 @@ jobs:
       matrix:
         include:
           - app: irrigator
-            version: "1.4.0"
+            version: "1.4.1"
           - app: grainulator
             version: "3.2.0"
     env:
@@ -58,7 +58,7 @@ jobs:
       matrix:
         include:
           - app: irrigator
-            version: "1.4.0"
+            version: "1.4.1"
           - app: grainulator
             version: "3.2.0"
     env:
